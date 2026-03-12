@@ -132,9 +132,9 @@ const Blog: React.FC = () => {
                 </div>
 
                 {/* Hover Effect */}
-                <div className={`absolute inset-0 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 ${
+                {/* <div className={`absolute inset-0 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 ${
                   isDark ? 'bg-blue-500/10' : 'bg-blue-500/5'
-                }`}></div>
+                }`}></div> */}
               </div>
             ))}
           </div>
