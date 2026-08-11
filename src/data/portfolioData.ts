@@ -14,58 +14,71 @@ export const personalInfo = {
 };
 
 export const skills = [
+  // Mobile App Deployment & Release
+  { name: "Google Play Console", icon: "Play", proficiency: 85, projects: 4 },
+  { name: "App Store Connect", icon: "Apple", proficiency: 80, projects: 3 },
+  { name: "TestFlight", icon: "Plane", proficiency: 80, projects: 3 },
+  { name: "Android App Signing", icon: "ShieldCheck", proficiency: 85, projects: 4 },
+  { name: "iOS Provisioning & Certificates", icon: "KeyRound", proficiency: 75, projects: 3 },
+  { name: "Internal / Closed Testing", icon: "Users", proficiency: 85, projects: 4 },
+  { name: "Production Releases", icon: "Rocket", proficiency: 85, projects: 4 },
+
+  // Mobile Development
   { name: "React Native", icon: "Smartphone", proficiency: 90, projects: 4 },
   { name: "Expo", icon: "Smartphone", proficiency: 88, projects: 4 },
+
+  // Frontend
   { name: "React.js", icon: "Atom", proficiency: 85, projects: 3 },
   { name: "Next.js", icon: "Layout", proficiency: 80, projects: 1 },
-
   { name: "JavaScript", icon: "Code", proficiency: 88, projects: 5 },
   { name: "TypeScript", icon: "FileCode", proficiency: 82, projects: 4 },
-
   { name: "HTML5", icon: "FileCode2", proficiency: 85, projects: 3 },
   { name: "CSS3", icon: "Palette", proficiency: 85, projects: 3 },
   { name: "Tailwind CSS", icon: "Wind", proficiency: 85, projects: 2 },
   { name: "Bootstrap", icon: "Layers", proficiency: 80, projects: 2 },
 
+  // Backend
   { name: "Node.js", icon: "Server", proficiency: 75, projects: 3 },
   { name: "Express.js", icon: "ServerCog", proficiency: 75, projects: 2 },
   { name: "REST APIs", icon: "Network", proficiency: 85, projects: 4 },
 
+  // Databases
   { name: "MongoDB", icon: "Database", proficiency: 75, projects: 3 },
   { name: "MySQL", icon: "Database", proficiency: 75, projects: 2 },
   { name: "SQL", icon: "Database", proficiency: 75, projects: 2 },
 
+  // Real-time & APIs
   { name: "Socket.IO", icon: "Activity", proficiency: 85, projects: 3 },
-
   { name: "Google Maps API", icon: "MapPin", proficiency: 80, projects: 2 },
 
+  // Payments
   { name: "Razorpay", icon: "CreditCard", proficiency: 85, projects: 2 },
   { name: "CC Avenue", icon: "CreditCard", proficiency: 85, projects: 2 },
   { name: "Cashfree", icon: "CreditCard", proficiency: 85, projects: 1 },
 
+  // Firebase & Analytics
   { name: "Firebase", icon: "Flame", proficiency: 85, projects: 3 },
   { name: "Firebase Crashlytics", icon: "AlertTriangle", proficiency: 85, projects: 3 },
   { name: "Firebase Analytics", icon: "BarChart3", proficiency: 85, projects: 3 },
   { name: "Firebase Push Notifications", icon: "Bell", proficiency: 80, projects: 2 },
-
   { name: "OneSignal", icon: "BellRing", proficiency: 80, projects: 1 },
-
   { name: "Microsoft Clarity", icon: "Eye", proficiency: 75, projects: 1 },
-
   { name: "Google Sheets API", icon: "Table", proficiency: 80, projects: 1 },
 
+  // Version Control
   { name: "Git", icon: "GitBranch", proficiency: 85, projects: 5 },
   { name: "GitHub", icon: "Github", proficiency: 85, projects: 5 },
 
+  // Design & Development Tools
   { name: "Figma", icon: "Figma", proficiency: 75, projects: 3 },
-
   { name: "Android Studio", icon: "Smartphone", proficiency: 80, projects: 4 },
   { name: "Xcode", icon: "Laptop", proficiency: 75, projects: 3 },
 
+  // UI & Animation
   { name: "Responsive Design", icon: "Monitor", proficiency: 85, projects: 4 },
-
   { name: "Framer Motion", icon: "Zap", proficiency: 80, projects: 1 },
 
+  // Other
   { name: "IoT Development", icon: "Cpu", proficiency: 70, projects: 1 },
 ];
 
@@ -74,9 +87,9 @@ export const projects = [
   {
     title: "Xpanse - Coffee Ordering App",
     description: "Developed a cross-platform coffee ordering app with real-time features. Integrated Razorpay & CCAvenue for secure payments, implemented Socket.IO for live order updates, and added Firebase Crashlytics & Analytics for monitoring. Added Google Maps for store locations and Microsoft Clarity for user behavior insights. Available on both Google Play Store and Apple App Store.",
-    technologies: ["React Native", "Expo", "Razorpay", "CCAvenue", "Socket.IO", "Firebase", "Google Maps", "Microsoft Clarity"],
+    technologies: ["React Native", "Razorpay", "CCAvenue", "Socket.IO", "Firebase", "Google Maps", "Microsoft Clarity"],
     githubUrl: "https://github.com/manasi-hongekar",
-    demoUrl: "https://play.google.com/store/apps/details?id=com.xpanse",
+    demoUrl: "https://play.google.com/store/apps/details?id=com.xpansecafe&pcampaignid=web_share",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.xpansecafe&pcampaignid=web_share",
     appStoreUrl: "https://apps.apple.com/in/app/xpanse/id6689495963"
   },
@@ -85,7 +98,7 @@ export const projects = [
     description: "Maintained and upgraded an e-commerce app with real-time order tracking. Integrated Cashfree Payment Gateway and Socket.IO for seamless checkout and live updates. Implemented Firebase Crashlytics & Analytics for crash reporting and performance tracking. Available on both Google Play Store and Apple App Store.",
     technologies: ["React Native", "Expo", "Cashfree", "Socket.IO", "Firebase", "REST APIs"],
     githubUrl: "https://github.com/manasi-hongekar",
-    demoUrl: "https://play.google.com/store/apps/details?id=com.bexcart",
+    demoUrl: "https://play.google.com/store/apps/details?id=com.B4E2X6&pcampaignid=web_share",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.B4E2X6&pcampaignid=web_share",
     appStoreUrl: "https://apps.apple.com/in/app/bex-social-commerce-app/id1610528205"
   },
@@ -94,9 +107,9 @@ export const projects = [
     description: "Maintaining an internal attendance tracking app with secure data storage and reporting. Built with React Native and Expo for cross-platform compatibility, ensuring reliable attendance management for the organization.",
     technologies: ["React Native", "Expo", "REST APIs", "Secure Storage"],
     githubUrl: "https://github.com/manasi-hongekar",
-    demoUrl: "#",
+    demoUrl: "https://play.google.com/store/apps/details?id=com.BexAttendance&pcampaignid=web_share",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.BexAttendance&pcampaignid=web_share",
-    appStoreUrl: "#"
+    appStoreUrl: "https://play.google.com/store/apps/details?id=com.BexAttendance&pcampaignid=web_share"
   },
   {
     title: "AKP Instrument Tracking App",
@@ -119,6 +132,36 @@ export const projects = [
     ],
     githubUrl: "https://github.com/manasi-hongekar",
     demoUrl: "https://ascendhigher.ae/ascendhigher/index.html"
+  },
+  {
+    title: "Namaste Ops",
+
+    description: "Developed an internal task and operations management application for the Namaste Chai team. Enables authorized employees and partners to manage assigned responsibilities, track task progress, monitor completion status, and streamline daily workflows. Built with secure authentication and designed to improve internal collaboration and operational efficiency. Available on both Google Play Store and Apple App Store.",
+
+    technologies: ["React Native", "WebView", "JavaScript"],
+
+    githubUrl: "https://github.com/manasi-hongekar",
+
+    demoUrl: "https://play.google.com/store/apps/details?id=com.namastechai.ops&pcampaignid=web_share",
+
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.namastechai.ops&pcampaignid=web_share",
+
+    appStoreUrl: "https://apps.apple.com/us/app/namaste-ops/id6790786462"
+  },
+  {
+    title: "CrewFlow App",
+
+    description: "Developed an internal task and operations management application for the Xpanse team. Enables authorized employees and partners to manage assigned responsibilities, track task progress, monitor completion status, and streamline daily workflows. Built with secure authentication to improve internal collaboration, organization, and operational efficiency. Available on both Google Play Store and Apple App Store.",
+
+    technologies: ["React Native", "WebView", "JavaScript"],
+
+    githubUrl: "https://github.com/manasi-hongekar",
+
+    demoUrl: "https://play.google.com/store/apps/details?id=com.xpanse_web&pcampaignid=web_share",
+
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.xpanse_web&pcampaignid=web_share",
+
+    appStoreUrl: "https://apps.apple.com/us/app/crewflow-app/id6792267721"
   }
 
 ];
@@ -206,7 +249,7 @@ export const education = [
     gpa: "",
     distinction: ""
   },
-   {
+  {
     degree: "Pre-University Course ",
     institution: "K.L.E. Society’s Raja Lakhamagouda Science Institute",
     location: "Belgaum",
@@ -214,7 +257,7 @@ export const education = [
     gpa: "",
     distinction: ""
   },
-     {
+  {
     degree: "Secondary School Leaving Certificate",
     institution: "St Joseph Convent High School",
     location: "Belgaum",
